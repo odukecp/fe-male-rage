@@ -153,9 +153,14 @@ const FONT_UEBERSCHRIFT = 'Affigere';
 const FONT_TEXT = 'Helvetica Neue';
 
 function setup() {
-    const vh = document.body.clientHeight || 1080;
-    const vw = document.body.clientWidth || 1920;
+    let vh = document.body.clientHeight || 1080;
+    let vw = document.body.clientWidth || 1920;
+    if (vh < 1080) {
+        vh = 1080;
+        vw = 1920;
+    }
     createCanvas(vw, vh);
+    console.log(vw, vh);
 }
 
 function draw() {
