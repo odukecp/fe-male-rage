@@ -150,7 +150,7 @@ const _affigereFont =
 })();
 
 const FONT_UEBERSCHRIFT = 'Affigere';
-const FONT_TEXT = 'helvetica neue italic';
+const FONT_TEXT = 'Helvetica Neue';
 
 function setup() {
     const vh = document.body.clientHeight || 1080;
@@ -378,7 +378,7 @@ function drawQuiz() {
         textFont(FONT_TEXT);
         textSize(32);
         textLeading(38);
-        textStyle(NORMAL);
+        textStyle(ITALIC);
         textAlign(LEFT, TOP);
         text(ans.text, x + 24, y + 24, ansW - 48, ansH - 48);
         textStyle(NORMAL);
