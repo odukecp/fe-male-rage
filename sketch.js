@@ -9,7 +9,7 @@ function draw() {
 
 const questions = [
     {
-        text: 'Wie reagierst du auf den Satz ”Ich hasse Männer“ als feministisches Systemkritiker*innen-Statement?',
+        text: 'Wie reagierst du auf den Satz “Ich hasse Männer” als feministisches Systemkritiker*innen-Statement?',
         answers: [
             {
                 text: 'Endlich spricht es mal jemand aus – weibliche Wut ist legitim und notwendig!',
