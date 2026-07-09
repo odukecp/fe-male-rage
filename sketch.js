@@ -225,7 +225,7 @@ function drawStart() {
 
     fill(92, 36, 131);
     noStroke();
-    rect(boxX, titleBoxY, boxW, titleBoxH, 6);
+    rect(boxX, titleBoxY, boxW, titleBoxH);
 
     fill(255, 230, 0);
     textStyle(NORMAL);
@@ -247,7 +247,7 @@ function drawStart() {
 
     fill(92, 36, 131);
     noStroke();
-    rect(subBoxX, subBoxY, subW, subBoxH, 6);
+    rect(subBoxX, subBoxY, subW, subBoxH);
 
     fill(255);
     textFont(FONT_TEXT);
@@ -273,7 +273,7 @@ function drawStart() {
 
     fill(isHov ? color(255, 230, 0) : color(92, 36, 131));
     noStroke();
-    rect(btnX, btnY, btnW, btnH, 6);
+    rect(btnX, btnY, btnW, btnH);
 
     fill(isHov ? color(0) : color(255, 230, 0));
     textFont(FONT_UEBERSCHRIFT);
@@ -345,7 +345,7 @@ function drawQuiz() {
 
     fill(92, 36, 131);
     noStroke();
-    rect(qBoxX, qBoxY, qBoxW, qBoxH, 6);
+    rect(qBoxX, qBoxY, qBoxW, qBoxH);
 
     fill(255, 230, 0);
     textFont(FONT_UEBERSCHRIFT);
@@ -377,7 +377,7 @@ function drawQuiz() {
 
         noStroke();
         fill(isHov ? color(255, 230, 0) : color(92, 36, 131));
-        rect(x, y, ansW, ansH, 6);
+        rect(x, y, ansW, ansH);
 
         fill(isHov ? color(0) : color(255));
         textFont(FONT_TEXT);
@@ -392,7 +392,7 @@ function drawQuiz() {
         const lblY = y + ansH + 16;
         fill(isHov ? color(255, 230, 0) : color(92, 36, 131));
         noStroke();
-        rect(lblX, lblY, labelW, labelH, 6);
+        rect(lblX, lblY, labelW, labelH);
 
         fill(isHov ? color(0) : color(255, 230, 0));
         textFont(FONT_UEBERSCHRIFT);
@@ -441,7 +441,7 @@ function drawResult() {
     const nameBoxX = (width - nameTextW) / 2;
     fill(92, 36, 131);
     noStroke();
-    rect(nameBoxX, nameBoxY, nameTextW, nameBoxH, 6);
+    rect(nameBoxX, nameBoxY, nameTextW, nameBoxH);
 
     fill(255, 230, 0);
     textStyle(NORMAL);
@@ -472,7 +472,7 @@ function drawResult() {
 
     fill(92, 36, 131);
     noStroke();
-    rect(descBoxX, descBoxY, descW, descBoxH, 6);
+    rect(descBoxX, descBoxY, descW, descBoxH);
 
     fill(255);
     textStyle(ITALIC);
@@ -488,7 +488,7 @@ function drawResult() {
 
     fill(isHov ? color(255, 230, 0) : color(92, 36, 131));
     noStroke();
-    rect(btnX, btnY, btnW, btnH, 6);
+    rect(btnX, btnY, btnW, btnH);
 
     fill(isHov ? color(0) : color(255, 230, 0));
     textFont(FONT_UEBERSCHRIFT);
